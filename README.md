@@ -1,0 +1,1 @@
+# WasteWise-Smart-Recycling-Waste-Collection-and-Management-Platform
